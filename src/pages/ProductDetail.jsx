@@ -20,9 +20,6 @@ function ProductDetail() {
       <Header></Header>
       <div className="max-w-7xl mx-auto px-6 py-8 h-screen">
         {/* Breadcrumb */}
-        <p className="text-sm text-gray-500 mb-6">
-          Home &gt; Product &gt; {product?.title}
-        </p>
 
         <div className="grid md:grid-cols-2 gap-12 items-start">
           {/* Product Image */}
